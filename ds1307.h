@@ -1,0 +1,26 @@
+/* 
+ * File:   ds1307.h
+ * Author: chira
+ *
+ * Created on 6 February, 2025, 7:52 PM
+ */
+
+#ifndef DS1307_H
+#define	DS1307_H
+
+#define SLAVE_WRITE             0b11010000 // 0xD0  -> write data from RTC
+#define SLAVE_READ              0b11010001 // 0xD1  -> read data from RTC
+
+#define SEC_ADDR                0x00
+#define MIN_ADDR                0x01
+#define HOUR_ADDR               0x02
+
+
+void init_ds1307(void);
+unsigned char read_ds1307(unsigned char addr);
+void write_ds1307(unsigned char addr, unsigned char data);
+static void get_time(unsigned char *clock_reg);
+static void display_time(unsigned char *clock_reg);
+
+#endif	/* DS1307_H */
+
