@@ -1,8 +1,8 @@
 /*
  * File:   main.c
- * Author: chira
+ * Author: chiranjeevi
  *
- * Created on 6 February, 2025, 7:31 PM
+ * Created on 6 February, 2025, 7:31 PM new commit
  */
 #pragma config WDTE = OFF
 #include "main.h"
